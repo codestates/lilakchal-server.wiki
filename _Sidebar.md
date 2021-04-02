@@ -1,4 +1,4 @@
-- [Home](https://github.com/codestates/SNB-server/wiki)
+- [Home](https://github.com/codestates/lilakchal-server/wiki)
 - Team
   - [Member](https://github.com/codestates/SNB-server/wiki/Team)
   - [Team Rule](https://github.com/codestates/SNB-server/wiki/Team-Rule)
