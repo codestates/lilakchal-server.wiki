@@ -5,7 +5,7 @@
 - [Requirements](https://github.com/codestates/lilakchal-server/wiki/Requirements)
 - [DB Schema](https://github.com/codestates/lilakchal-server/wiki/DB-Schema)
 - [Work flow](https://github.com/codestates/lilakchal-server/wiki/Work-flow)
-- [Wire frame](https://github.com/codestates/lilakchal-server/wiki/Wire-frame)
+- [Mock Up](https://github.com/codestates/lilakchal-server/wiki/Wire-frame)
 - [API](https://github.com/codestates/lilakchal-server/wiki/API-Documents)
 - [App View](https://github.com/codestates/lilakchal-server/wiki/App-Viwe)
 - [Tech References](https://github.com/codestates/lilakchal-server/wiki/Tech-References)
