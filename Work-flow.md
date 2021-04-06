@@ -1,5 +1,6 @@
 # Front-end
-![TTANGTTANG_Front](https://user-images.githubusercontent.com/72400381/113372237-297de180-93a3-11eb-94de-13e73986f12f.jpeg)
+![TTM-Front](https://user-images.githubusercontent.com/72400381/113721328-64c53b00-972a-11eb-9ac6-8b1fd62c3e7e.jpeg)
 
 # Back-end
-![TTANGTTANG_Back](https://user-images.githubusercontent.com/72400381/113372245-2d116880-93a3-11eb-8260-cca3095e9407.jpeg)
+![TTM-Server](https://user-images.githubusercontent.com/72400381/113721324-642ca480-972a-11eb-916b-fee63b848c6b.jpeg)
+![TTM-Socket](https://user-images.githubusercontent.com/72400381/113721315-61ca4a80-972a-11eb-9c17-eee095d86194.jpeg)
