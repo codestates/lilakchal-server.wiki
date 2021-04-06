@@ -1,1 +1,1 @@
-![Lilakchal](https://user-images.githubusercontent.com/72400381/113372101-d60b9380-93a2-11eb-84e3-8ea8ccdfbfa4.png)
+![TTM-Schema](https://user-images.githubusercontent.com/72400381/113721585-9ccc7e00-972a-11eb-8077-f61ef1fa762e.png)
