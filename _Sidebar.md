@@ -6,6 +6,6 @@
 - [DB Schema](https://github.com/codestates/lilakchal-server/wiki/DB-Schema)
 - [Work flow](https://github.com/codestates/lilakchal-server/wiki/Work-flow)
 - [Mock Up](https://github.com/codestates/lilakchal-server/wiki/Mock-Up)
-- [API](https://github.com/codestates/lilakchal-server/wiki/API-Documents)
+- [API Documents](https://github.com/codestates/lilakchal-server/wiki/API-Documents)
 - [App View](https://github.com/codestates/lilakchal-server/wiki/App-Viwe)
 - [Tech References](https://github.com/codestates/lilakchal-server/wiki/Tech-References)
