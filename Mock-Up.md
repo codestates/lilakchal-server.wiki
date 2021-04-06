@@ -1,11 +1,14 @@
 # Landing Page
-![TTM_Landing](https://user-images.githubusercontent.com/72400381/113373334-8e3a3b80-93a5-11eb-9da6-f90269c1007b.jpeg)
+![TTM-Landing](https://user-images.githubusercontent.com/72400381/113722334-4875ce00-972b-11eb-9529-27d9fe66f193.jpeg)
 
 # Search Page
-![TTM_Search](https://user-images.githubusercontent.com/72400381/113373341-91cdc280-93a5-11eb-9276-22f6bfca876c.jpeg)
+![TTM-Search](https://user-images.githubusercontent.com/72400381/113722332-4744a100-972b-11eb-9961-4b456058c3ed.jpeg)
 
 # Sale Page
-![TTM_Sale](https://user-images.githubusercontent.com/72400381/113373343-92feef80-93a5-11eb-8b49-bbaaa47a653e.jpeg)
+![TTM-Register](https://user-images.githubusercontent.com/72400381/113722327-46ac0a80-972b-11eb-816d-15092d9d27b8.jpeg)
 
 # My page
-![TTM_My-page](https://user-images.githubusercontent.com/72400381/113373338-909c9580-93a5-11eb-83ff-5b3717e7532f.jpeg)
+![TTM-Mypage](https://user-images.githubusercontent.com/72400381/113722317-457add80-972b-11eb-840d-7b142f1149cb.jpeg)
+
+# Chat
+![TTM-Chat](https://user-images.githubusercontent.com/72400381/113722309-43188380-972b-11eb-9924-74818dcc303c.jpeg) 
