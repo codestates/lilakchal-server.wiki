@@ -1,1 +1,1 @@
-![TTM-Schema](https://user-images.githubusercontent.com/72400381/113721585-9ccc7e00-972a-11eb-8077-f61ef1fa762e.png)
+![TTM-Schema](https://user-images.githubusercontent.com/72400381/115686244-f8864080-a393-11eb-979c-485ba4bb13c3.png)
