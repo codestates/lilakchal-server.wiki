@@ -56,7 +56,7 @@
 <div markdown="1">
 
 - Header 컴포넌트 구현
-  - DegaultGroup과 MyoptionGroup으로 나누어 그인 상태와 페이지 상태에 따른 메뉴 랜더링
+  - DefaultGroup과 MyoptionGroup으로 나누어 그인 상태와 페이지 상태에 따른 메뉴 랜더링
   - 레이아웃 구성
   - 디자인 구성
 
